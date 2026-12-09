@@ -21,8 +21,8 @@ export const profile = {
   company: name,
   location: 'Kerala', // TODO (optional): your town or district, e.g. "Kochi, Kerala"
 
-  // Photo in the /public folder, e.g. '/riya.jpg'. While it is '', the site shows Riya's initials.
-  photo: '', // TODO: add Riya's photo to /public and put its name here
+  // Photo in the /public folder. Set to '' to show initials instead.
+  photo: '/riya.jpg',
 
   headline: 'Start your own',
   headlineAccent: `${name} centre`,
